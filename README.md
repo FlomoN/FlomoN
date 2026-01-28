@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi I'm Florian 👋
+
+I'm a software engineer from Germany working at vent.io.
+
+I like Kubernetes, Go, 3D Printing, Frontend and Backend Engineering, Motorbikes, HackTheBox (in no particular order).
+
+I have a blog [here](https://flomon.de) :)
 
 <!--
 **FlomoN/FlomoN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
