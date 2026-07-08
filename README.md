@@ -1,6 +1,6 @@
 ## Hi I'm Florian 👋
 
-I'm a software engineer from Germany working at vent.io.
+I'm a software engineer from Germany working at Grafana Labs.
 
 I like Kubernetes, Go, 3D Printing, Frontend and Backend Engineering, Motorbikes, HackTheBox (in no particular order).
 
